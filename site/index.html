@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tallyman: affiliate tracking for SaaS on Stripe, without the spreadsheet</title>
+  <meta name="description" content="Give each partner a link and a page. Tallyman reads your Stripe payments to credit them, refunds and upgrades included, and works out every payout. Free, open source, and you host it.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'none'; base-uri 'none'; form-action 'none'">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body>
+  <header class="top">
+    <img src="logo.svg" alt="Tallyman" class="logo" width="111" height="32">
+    <nav><a href="partner/#demo">See a partner page</a><a href="#install">Install</a><a href="https://github.com/amancollective/tallyman">GitHub</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>An affiliate program for your SaaS, without the spreadsheet.</h1>
+      <p>Tallyman gives each partner a referral link and their own page. It reads your Stripe payments to credit them, works out every commission with upgrades and refunds included, and gathers what's due into payouts you approve.</p>
+      <p class="cta"><a class="btn primary" href="partner/#demo">See a partner's page</a><a class="btn" href="https://github.com/amancollective/tallyman#install-it">Install it</a></p>
+      <img class="shot" src="example.png" alt="The Tallyman dashboard: money due to partners, on hold and paid, and a list of commissions from Stripe payments, with one refund taken back." width="1200" height="760">
+    </section>
+    <section>
+      <h2>What it does</h2>
+      <ul>
+        <li><b>Links that stick.</b> A small script on your site remembers which partner sent each visitor, for as many days as you choose. The first partner to send someone keeps them.</li>
+        <li><b>Commissions from real payments.</b> Tallyman listens to Stripe. When a referred customer pays, the partner earns their percentage. Upgrades earn more; refunds take it back.</li>
+        <li><b>Coupon codes count too.</b> Give a partner their own Stripe promotion code, and anyone who uses it is credited to them.</li>
+        <li><b>A page for each partner.</b> Their link, clicks, customers, and what's on hold, due and paid. They add their own payout details.</li>
+        <li><b>Payouts you approve.</b> Commissions wait out a hold period, then Tallyman gathers them and makes a payout file for PayPal, Wise or your bank. It never moves money itself.</li>
+      </ul>
+    </section>
+    <section id="install">
+      <h2>Install it</h2>
+      <p>Tallyman is a small Node app with no dependencies. Run it on Render, with Docker, or on a server you already have, then add one script to your site and one webhook in Stripe. The <a href="https://github.com/amancollective/tallyman#install-it">README</a> walks through each step.</p>
+    </section>
+    <section>
+      <h2>Want help?</h2>
+      <p>Tallyman is made by Aman Dudeja. To get it set up for your SaaS, or your partner program designed and launched, get in touch at <a href="https://amandudeja.com">amandudeja.com</a>.</p>
+    </section>
+  </main>
+  <footer class="foot">Tallyman is open source under the MIT licence.</footer>
+</body>
+</html>

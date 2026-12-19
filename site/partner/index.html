@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Partner page</title>
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="partner.css">
+</head>
+<body>
+  <main class="wrap">
+    <p class="demo-note" id="demo-note" hidden>This is a demo with made-up numbers. Each real partner gets a page like this from the program they promote.</p>
+    <header class="head"><p class="mute" id="program">Partner program</p><h1 id="hello">Your partner page</h1></header>
+
+    <section id="page" hidden>
+      <div class="card">
+        <h2>Your link</h2>
+        <p class="quiet" id="terms"></p>
+        <div class="copy-row"><label class="sr-only" for="link">Your link</label><input id="link" readonly><button class="btn primary" id="copy" type="button">Copy</button></div>
+        <p class="mute" id="coupon-note" hidden>Customers who use your coupon code are credited to you too.</p>
+      </div>
+      <div class="tiles">
+        <div class="tile"><span class="n" id="clicks">0</span><span>clicks in the last 30 days</span></div>
+        <div class="tile"><span class="n" id="customers">0</span><span>customers you sent</span></div>
+        <div class="tile hold"><span class="n" id="hold">$0</span><span>on hold, in case of refunds</span></div>
+        <div class="tile due"><span class="n" id="due">$0</span><span>ready for your next payout</span></div>
+        <div class="tile"><span class="n" id="paid">$0</span><span>paid to you so far</span></div>
+      </div>
+      <form class="card" id="details-form" novalidate>
+        <h2>How to pay you</h2>
+        <label>Payout details <span class="hint">for example "PayPal: you@example.com" or your Wise email. Only the program sees this.</span><textarea id="details" rows="2" maxlength="500"></textarea></label>
+        <div class="actions"><button class="btn" type="submit">Save</button><span id="details-saved" class="mute" role="status"></span></div>
+      </form>
+      <div class="card table-wrap">
+        <h2>Your commissions</h2>
+        <table class="table"><thead><tr><th>Date</th><th>Customer</th><th>What</th><th class="num">Commission</th><th>Status</th></tr></thead><tbody id="commissions"></tbody></table>
+      </div>
+    </section>
+
+    <section id="apply" class="card" hidden>
+      <h2>Apply to be a partner</h2>
+      <p class="quiet">Tell the team a little about you. If they approve you, they'll send you your own partner page with your link.</p>
+      <form id="apply-form" novalidate>
+        <label>Your name <input name="name" maxlength="120" autocomplete="name"></label>
+        <label>Email <input name="email" type="email" maxlength="254" autocomplete="email"></label>
+        <label>Where you'd share it <span class="hint">your newsletter, channel, community or site</span><textarea name="note" rows="3" maxlength="1000"></textarea></label>
+        <p id="apply-error" class="error" role="alert" hidden></p>
+        <button class="btn primary" type="submit">Apply</button>
+      </form>
+    </section>
+
+    <p id="message" class="card" hidden></p>
+    <footer class="foot mute">Commissions come from real payments. Refunds within the hold take back their commission.</footer>
+  </main>
+  <p id="toast" class="toast" role="status" hidden></p>
+  <script src="partner.js"></script>
+</body>
+</html>

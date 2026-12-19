@@ -1,0 +1,8 @@
+.wrap { max-width: 920px; margin: 0 auto; padding: 32px 20px 48px; display: grid; gap: 18px; }
+.head h1 { font-size: 30px; }
+.head p { margin: 0; }
+section { display: grid; gap: 16px; }
+form { display: grid; gap: 14px; }
+.actions { display: flex; gap: 12px; align-items: center; }
+.demo-note { margin: 0; padding: 10px 14px; border-radius: 10px; background: rgba(255, 184, 107, .14); color: var(--amber); font-size: 14px; }
+.foot { text-align: center; }

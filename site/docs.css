@@ -1,0 +1,26 @@
+@font-face { font-family: 'Rethink Sans'; src: url('fonts/rethink-sans.woff2') format('woff2'); font-weight: 400 800; font-display: swap; }
+:root { --bg: #04293A; --panel: #073447; --ink: #F2FFFC; --body: #A8CBD0; --line: #124A60; --lilac: #38E1C6; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.65 'Rethink Sans', system-ui, sans-serif; }
+a { color: var(--lilac); text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--lilac); outline-offset: 3px; }
+.top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; padding: 20px clamp(16px, 5vw, 56px); border-bottom: 1px solid var(--line); }
+.logo { height: 32px; width: auto; }
+.top nav { display: flex; gap: 22px; font-weight: 700; }
+.top nav a { color: var(--ink); text-decoration: none; }
+.top nav a:hover { color: var(--lilac); }
+main { max-width: 1080px; margin: 0 auto; padding: 0 clamp(16px, 5vw, 56px); }
+section { padding: 44px 0; border-bottom: 1px solid var(--line); }
+section:last-child { border-bottom: 0; }
+h1, h2 { font-family: 'Rethink Sans', sans-serif; letter-spacing: -0.02em; line-height: 1.1; margin: 0 0 18px; }
+h1 { font-size: clamp(36px, 6vw, 60px); max-width: 15ch; }
+h2 { font-size: 28px; }
+p, li { color: var(--body); max-width: 70ch; }
+b { color: var(--ink); }
+ul { padding-left: 20px; display: grid; gap: 10px; }
+.hero { padding-top: 64px; }
+.cta { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 36px; }
+.btn { display: inline-block; padding: 12px 20px; border-radius: 12px; font-weight: 800; text-decoration: none; border: 1px solid #1D5E77; color: var(--ink); background: var(--panel); }
+.btn.primary { background: var(--lilac); border-color: var(--lilac); color: var(--bg); }
+.shot { width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--line); box-shadow: 0 24px 64px rgba(0, 0, 0, .4); }
+.foot { text-align: center; padding: 32px 16px; color: var(--body); font-size: 15px; border-top: 1px solid var(--line); }

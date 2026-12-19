@@ -1,0 +1,35 @@
+name: Something's broken
+description: Tallyman isn't doing what it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where?
+      options:
+        - Tracking script and referral links
+        - Stripe webhook and commissions
+        - Refunds and upgrades
+        - Partner pages
+        - Payouts
+        - The dashboard
+        - Running it on a server
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: What happened
+      description: Say which Stripe event or payment was involved (its ID is fine) and what Tallyman showed. Never paste API keys, webhook secrets or customer details. Remove anything private first.
+  - type: input
+    id: setup
+    attributes:
+      label: Browser, device or system
+      placeholder: e.g. Node 22 on Render, Docker on a VPS

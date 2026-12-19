@@ -1,0 +1,32 @@
+# Lets "Deploy to Render" set up Tallyman in a few clicks.
+# Partners and commissions live on a disk, which needs one of Render's paid
+# plans: on the free plan everything would be lost on restart.
+services:
+  - type: web
+    name: tallyman
+    runtime: node
+    plan: starter
+    buildCommand: echo "Nothing to build"
+    startCommand: node server.mjs
+    healthCheckPath: /health
+    disk:
+      name: tallyman-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: TALLYMAN_PASSWORD
+        generateValue: true
+      - key: TALLYMAN_SECRET
+        generateValue: true
+      - key: TALLYMAN_API_KEY
+        generateValue: true
+      - key: TALLYMAN_DATA_DIR
+        value: /var/data
+      - key: TALLYMAN_TRUST_PROXY
+        value: "1"
+      - key: STRIPE_WEBHOOK_SECRET
+        sync: false
+      - key: TALLYMAN_PUBLIC_URL
+        sync: false
